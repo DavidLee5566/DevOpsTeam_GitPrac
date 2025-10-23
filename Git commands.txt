@@ -1,0 +1,24 @@
+- Create your main directory:
+mkdir ProjectDirectory
+
+- Navigate into it:
+cd ProjectDirectory
+
+- Create a subdirectory for your first project:
+mkdir Project1
+cd Project1
+
+- Initialize Git
+Initialize your repository with the main branch:
+git init -b main
+
+ Link Local and Remote Repositories
+1. Connect your local folder to the GitHub repository:
+git remote add origin https://github.com/<your-username>/<repository-name>.git
+
+2.Verify the connection:
+git remote -v
+
+Document Evidence of Work
+- Generate a log of all commits:
+git log
